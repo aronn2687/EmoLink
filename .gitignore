@@ -1,0 +1,17 @@
+# Environments
+venv/
+ai_service/venv/
+__pycache__/
+*.pyc
+
+# IDEs and Tools
+.idea/
+.vscode/
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Secrets (CRITICAL: Do not upload API keys!)
+ai_service/.env
