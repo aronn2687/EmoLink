@@ -15,7 +15,7 @@ def generate_topics(prompt: str) -> dict:
     genai.configure(api_key=os.getenv("GEMINI_API_KEY"))
     
     model = genai.GenerativeModel(
-        model_name="gemini-2.5-flash",
+        model_name="gemini-1.5-flash",
         generation_config={"response_mime_type": "application/json"}
     )
     
